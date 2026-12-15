@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    // Environment Settings
+    "target": "es2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+
+    // Output (tsx runs TS directly; tsc is used for type-checking)
+    "noEmit": true,
+    "sourceMap": true,
+
+    // Strict Typechecking
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+
+    // Recommended Module Safety
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["src", "../shared"]
+}
