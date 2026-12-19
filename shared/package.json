@@ -2,7 +2,7 @@
   "name": "@med-safety/shared",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "./index.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -12,5 +12,7 @@
   "type": "module",
   "dependencies": {
     "zod": "^4.6.7"
-  }
+  },
+  "types": "./index.ts",
+  "exports": "./index.ts"
 }
